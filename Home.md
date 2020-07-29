@@ -1,2 +1,2 @@
 Foo bar foo 
-bar foo bar
+bar foo\tbar
